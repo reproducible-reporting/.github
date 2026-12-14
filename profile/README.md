@@ -1,5 +1,3 @@
-The GitHub organization "Reproducible Reporting" develops StepUp,
-an open-source tool to build scientific publications and datasets as executable workflows.
 Data analysis, plotting and typesetting all happen on a computer,
 yet reproducing or extending a publication still means redoing much of this work by hand.
 With StepUp, you record the path from raw data to final manuscript or dataset
